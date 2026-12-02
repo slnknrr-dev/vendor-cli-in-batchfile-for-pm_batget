@@ -7,7 +7,7 @@ vendor and kbcolors for Windows: find the hardware vendor and run its scripts.
 | kind | cli |
 | version | 0.1.0 |
 | category | vendor |
-| bin | `vendor` `kbcolors` |
+| bin | `kbcolors` `vendor` |
 | depends | [argp][] [bdb][] [cim][] |
 | license | MIT |
 
@@ -25,7 +25,7 @@ batget install vendor
 
 ## Status
 
-The code follows the second banix calling convention. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version. Every command also comes as one `.bat` file in the release.
 
 ## License
 

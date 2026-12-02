@@ -7,7 +7,7 @@ vendor и kbcolors для Windows: определение производите
 | kind | cli |
 | version | 0.1.0 |
 | category | vendor |
-| bin | `vendor` `kbcolors` |
+| bin | `kbcolors` `vendor` |
 | depends | [argp][] [bdb][] [cim][] |
 | license | MIT |
 
@@ -25,7 +25,7 @@ batget install vendor
 
 ## Состояние
 
-Код переведён на второе соглашение о вызове banix. Релиза пока нет.
+Работает. Код следует второму соглашению о вызове banix; вывод и коды выхода совпадают с первой версией. Каждая команда есть и одним файлом `.bat` в релизе.
 
 ## Лицензия
 

@@ -5,7 +5,7 @@ vendor и kbcolors для Windows: определение производите
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | vendor |
 | bin | `kbcolors` `vendor` |
 | depends | [argp][] [bdb][] [cim][] |

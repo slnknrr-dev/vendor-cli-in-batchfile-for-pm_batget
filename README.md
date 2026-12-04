@@ -5,7 +5,7 @@ vendor and kbcolors for Windows: find the hardware vendor and run its scripts.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.1 |
+| version | 0.1.2 |
 | category | vendor |
 | bin | `kbcolors` `vendor` |
 | depends | [argp][] [bdb][] [cim][] |
@@ -32,6 +32,6 @@ Works. The code follows the second banix calling convention; output and exit cod
 MIT, see [LICENSE.md](LICENSE.md). По-русски: [README_RU.md](README_RU.md).
 
 [argp]: https://github.com/slnknrr-dev/argp-lib-in-batchfile-for-pm_batget
-[asus]: https://github.com/slnknrr-dev/asus-sys-in-batchfile-for-pm_batget
+[asus]: https://github.com/slnknrr-dev/asus-sys-in-powershell-for-pm_batget
 [bdb]: https://github.com/slnknrr-dev/bdb-lib-in-batchfile-for-pm_batget
 [cim]: https://github.com/slnknrr-dev/cim-lib-in-batchfile-for-pm_batget
